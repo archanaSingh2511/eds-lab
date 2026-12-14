@@ -1,0 +1,38 @@
+.testimonial {
+  display: grid;
+  gap: 24px;
+}
+
+.testimonial figure {
+  margin: 0;
+  padding: 24px;
+  border-left: 4px solid var(--link-color);
+  background-color: var(--light-color);
+}
+
+.testimonial blockquote {
+  margin: 0;
+  font-size: var(--heading-font-size-s);
+  line-height: 1.4;
+}
+
+.testimonial figcaption {
+  margin-top: 16px;
+  color: var(--dark-color);
+  font-size: var(--body-font-size-s);
+}
+
+.testimonial blockquote p,
+.testimonial figcaption p {
+  margin: 0;
+}
+
+.testimonial blockquote p + p {
+  margin-top: 16px;
+}
+
+@media (width >= 900px) {
+  .testimonial {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
